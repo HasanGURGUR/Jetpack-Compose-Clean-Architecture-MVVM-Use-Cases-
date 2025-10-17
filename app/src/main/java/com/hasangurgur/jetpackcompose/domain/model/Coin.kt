@@ -1,6 +1,5 @@
 package com.hasangurgur.jetpackcompose.domain.model
 
-import com.google.gson.annotations.SerializedName
 import com.hasangurgur.jetpackcompose.data.remote.dto.CoinDto
 
 data class Coin(

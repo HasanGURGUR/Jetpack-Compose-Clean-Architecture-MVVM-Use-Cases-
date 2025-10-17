@@ -7,5 +7,5 @@ interface CoinRepository {
 
     suspend fun  getCoins() : List<CoinDto>
 
-    suspend fun getCoinnById(coinId : String) : CoinDetailDto
+    suspend fun getCoinById(coinId : String) : CoinDetailDto
 }
